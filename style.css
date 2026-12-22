@@ -401,7 +401,7 @@ ul {
     left: -25px;
     width: 50px;
     height: 50px;
-    background: radial-gradient(circle at 30% 30%, #b91c1c, #7f1d1d, #450a0a);
+    background: radial-gradient(circle at 30% 30%, #85e538, #7ac53e, #65af29);
     border-radius: 50%;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(0, 0, 0, 0.8);
     border: 2px solid #991b1b;
