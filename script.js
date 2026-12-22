@@ -707,7 +707,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const inputPass = prompt("Masukkan kata sandi konfirmasi untuk mereset seluruh data:");
             if (inputPass === null) return; // User cancelled the prompt
 
-            if (inputPass === "peismatariskeren") {
+            if (inputPass === "yaspiyah17") {
                 if (confirm("PERINGATAN: Apakah Anda yakin ingin menghapus SEMUA data absensi tamu? Tindakan ini akan mengosongkan data lokal.")) {
                     const confirmSecond = confirm("TINDAKAN INI TIDAK BISA DIBATALKAN. Anda yakin ingin melanjutkan?");
                     if (confirmSecond) {
