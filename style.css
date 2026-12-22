@@ -402,9 +402,9 @@ ul {
     width: 30px;
     height: 30px;
     background: radial-gradient(circle at 30% 30%, #669a03, #669a03, #669a03);
-    border-radius: 50%;
+    border-radius: 40%;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(0, 0, 0, 0.8);
-    border: 2px solid #f2f3af;
+    border: 1px solid #f2f3af;
     z-index: 5;
     display: flex;
     justify-content: center;
