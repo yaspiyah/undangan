@@ -198,36 +198,36 @@ document.addEventListener("DOMContentLoaded", function () {
 // =========================================
 document.addEventListener("DOMContentLoaded", function () {
     // 1. Inisialisasi Database Lokal & Konfigurasi Default
-    const DEFAULT_PASS = "angkatan36nihbos";
+    const DEFAULT_PASS = "yaspiyah17";
     // Taruh URL Google Apps Script Web App Anda di bawah ini agar sinkronisasi berfungsi secara global di HP dan laptop tamu
     const DEFAULT_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx2iMgNtNQOYGiql7ipyQk2CbE6IO_EACghWUjtKteLv7VUn8kL__mXkE2qzHaDg0aE/exec";
     const MOCK_WISHES = [
         {
             id: "mock-1",
             timestamp: new Date(Date.now() - 3600000 * 2).toISOString(),
-            nama: "H. Ahmad Fauzi",
+            nama: "Bangga Hr",
             alamat: "-",
             kategori: "Wali Santri",
             jumlah: 1,
-            ucapan: "Selamat atas kelulusan Angkatan 36 Peismataris. Semoga menjadi ilmu yang barokah dan bermanfaat bagi agama, nusa, dan bangsa. Aamiin."
+            ucapan: "Mabruk Alumni Yaspiyah"
         },
         {
             id: "mock-2",
             timestamp: new Date(Date.now() - 3600000 * 5).toISOString(),
-            nama: "Muhammad Ilham, S.Kom",
+            nama: "Bangga Hr",
             alamat: "-",
             kategori: "Alumni",
             jumlah: 1,
-            ucapan: "Mabruk untuk adik-adik kelas! Terus berjuang di jenjang berikutnya. Jangan lupakan almamater Pesantren Al-Hamidiyah."
+            ucapan: "Mabruk Alumni Yaspiyah"
         },
         {
             id: "mock-3",
             timestamp: new Date(Date.now() - 3600000 * 12).toISOString(),
-            nama: "Ahmad Rayhan",
+            nama: "Bangga Hr",
             alamat: "-",
             kategori: "Santri",
             jumlah: 1,
-            ucapan: "Selamat dan sukses Haflatut Takharruj Angkatan 36 MTS-MA Al-Hamidiyah. Peismataris Keren!"
+            ucapan: "Mabruk Alumni Yaspiyah"
         }
     ];
 
