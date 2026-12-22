@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* =========================================
        COUNTDOWN TIMER
        ========================================= */
-    // Target date: June 15, 2026 08:00:00
+    // Target date: April 17, 2027 08:00:00
     const targetDate = new Date('April 17, 2027 08:00:00').getTime();
     const daysEl = document.getElementById('days');
     const hoursEl = document.getElementById('hours');
