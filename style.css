@@ -1954,16 +1954,16 @@ ul {
 .card-header-elegant {
     margin-bottom: 25px;
     border-bottom: 1px solid rgba(212, 175, 55, 0.2);
-    padding-bottom: 15px;
+    padding-bottom: 10x;
 }
 
 .card-header-elegant h3 {
-    font-size: 1.8rem;
+    font-size: 1.2rem;
     color: var(--champagne-gold);
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 8px;
+    gap: 10px;
+    margin-bottom: 6px;
 }
 
 .card-header-elegant p {
