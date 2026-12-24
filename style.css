@@ -751,9 +751,9 @@ ul {
 
 .target-date-display {
     font-family: var(--font-heading);
-    font-size: 1.3rem;
+    font-size: 1.8rem;
     color: var(--champagne-gold);
-    margin-bottom: 10px;
+    margin: 20 0 0 10;
     letter-spacing: 2px;
 }
 
