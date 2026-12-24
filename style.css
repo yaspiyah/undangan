@@ -542,7 +542,7 @@ ul {
     height: auto;
     object-fit: contain;
     filter: drop-shadow(0 6px 20px rgba(212, 175, 55, 0.6));
-    margin-top: -30px; /* Pull up to reduce empty top gap */
+    margin-top: -10px; /* Pull up to reduce empty top gap */
     margin-bottom: 0px; /* Pull closer to ROAD TO */
     display: block;
 }
