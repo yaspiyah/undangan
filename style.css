@@ -251,7 +251,7 @@ ul {
 /* Envelope Container */
 .envelope-container {
     width: 320px;
-    height: 220px;
+    height: 180px;
     position: relative;
     /* Floating Effect */
     animation: float 3s ease-in-out infinite;
