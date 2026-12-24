@@ -749,7 +749,7 @@ ul {
 
 .target-date-display {
     font-family: var(--font-heading);
-    font-size: 1.5rem;
+    font-size: 0.8rem;
     color: var(--champagne-gold);
     margin-bottom: 30px;
     letter-spacing: 2px;
