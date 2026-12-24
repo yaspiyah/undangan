@@ -200,7 +200,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 1. Inisialisasi Database Lokal & Konfigurasi Default
     const DEFAULT_PASS = "yaspiyah17";
     // Taruh URL Google Apps Script Web App Anda di bawah ini agar sinkronisasi berfungsi secara global di HP dan laptop tamu
-    const DEFAULT_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzkoNYSZDdypIOiY1BxkUHFYg5QoYvAuzRJ1v_HO3NxzG_ZoI797myWz01ajLvZMgvG/exec";
+    const DEFAULT_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzIf6-AGRjmgLYGSHQnlf3qTUlZwLpCHAf7RzDPifdKvcPHGRXbncns_fXhhN-9o5Uw/exec";
     const MOCK_WISHES = [
         {
             id: "mock-1",
