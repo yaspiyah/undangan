@@ -1446,7 +1446,7 @@ ul {
 }
 
 .logo-santri {
-    height: 90px;
+    height: 140px;
     filter: brightness(0) saturate(100%) invert(77%) sepia(26%) saturate(1514%) hue-rotate(5deg) brightness(96%) contrast(89%) drop-shadow(0 2px 4px rgba(0,0,0,0.3));
 }
 
