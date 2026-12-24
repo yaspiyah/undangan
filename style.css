@@ -148,7 +148,7 @@ ul {
 /* Typography Utilities */
 .section-title {
     text-align: center;
-    font-size: 2.5rem;
+    font-size: 1.5rem;
     background-image: var(--metallic-gold);
     -webkit-background-clip: text;
     background-clip: text;
