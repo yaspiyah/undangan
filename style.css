@@ -430,7 +430,7 @@ ul {
 }
 
 .envelope-guest {
-    font-family: var(--font-heading);
+    font-family: var(--font-tamu);
     color: var(--dark-navy);
     font-weight: 700;
     font-size: 20px;
